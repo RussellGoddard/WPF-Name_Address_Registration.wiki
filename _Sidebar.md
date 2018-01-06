@@ -12,7 +12,7 @@
 [Name, PersonalAddress Class WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
 [Create Person WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_CreatePerson)<br />
 [Save and load file WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_ReadAndWriteFile)<br />
-[Search WIP]<br />
+[Search WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Search)<br />
 [Focus and Blur events WIP]<br />
 [Misc WIP]<br />
 
