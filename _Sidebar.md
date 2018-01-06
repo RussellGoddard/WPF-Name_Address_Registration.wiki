@@ -14,5 +14,5 @@
 [Save and load file WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_ReadAndWriteFile)<br />
 [Search WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Search)<br />
 [Focus and Blur events WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_FocusBlur)<br />
-[Misc WIP]<br />
+[Misc WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Misc)<br />
 
