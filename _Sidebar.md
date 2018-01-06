@@ -9,8 +9,8 @@
 <h2>C#</h2>
 
 [Person Class WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Person)<br />
-[Name, PersonalAddress Class WIP]<br />
-[Create new Person WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
+[Name, PersonalAddress Class WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
+[Create new Person WIP]<br />
 [Save and load file WIP]<br />
 [Search WIP]<br />
 [Focus and Blur events WIP]<br />
