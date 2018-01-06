@@ -11,7 +11,7 @@
 [Name and PersonalAddress Class WIP]<br />
 [Create new Person WIP]<br />
 [Save and load file WIP]<br />
-[Search]<br />
+[Search WIP]<br />
 [Focus and Blur events WIP]<br />
 [Misc WIP]<br />
 
