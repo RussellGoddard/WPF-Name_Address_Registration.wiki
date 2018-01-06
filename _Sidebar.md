@@ -8,7 +8,7 @@
 [Everything Else WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_EverythingElse)<br />
 <h2>C#</h2>
 [Person Class WIP]<br />
-[Name and PersonalAddress Class WIP]<br />
+[Name, PersonalAddress Class WIP]<br />
 [Create new Person WIP]<br />
 [Save and load file WIP]<br />
 [Search WIP]<br />
