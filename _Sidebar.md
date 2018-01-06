@@ -1,6 +1,15 @@
 # WPF Name and Address Registration Menu
 [Home](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki)
 
-<h2>Updates</h2>
-
-
+<h2>WPF</h2>
+[Overview WIP]<br />
+[DataGrid WIP]<br />
+[Everything Else WIP]<br />
+<h2>C#</h2>
+[Person Class WIP]<br />
+[Name and PersonalAddress Class WIP]<br />
+[Create new Person WIP]<br />
+[Save and load file WIP]<br />
+[Search]<br />
+[Focus and Blur events WIP]<br />
+[Misc WIP]<br />
