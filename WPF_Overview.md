@@ -4,6 +4,4 @@ Overall the xaml is divided into two main sections, the datagrid which displays 
 
 <br />
 
-[Link to full size image](https://github.com/RussellGoddard/WPF-Name_Address_Registration/blob/master/Pictures/Full%20xaml.PNG)
-
 <img src="https://github.com/RussellGoddard/WPF-Name_Address_Registration/blob/master/Pictures/Full%20xaml.PNG" width="1000">
