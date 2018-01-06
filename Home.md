@@ -2,7 +2,7 @@ This wiki will be used to show and describe how each portion of this WPF app wor
 
 All pictures shown are in the Pictures folder.
 
-Note: The writing of everything is still a WIP but as a placeholder I will upload images of the code and any relevant app behaviors
+Note: The writing of everything is still a WIP but as a placeholder I will at minimum upload images of the code.
 
 <br />
 
