@@ -20,7 +20,9 @@ Global Variables:
 
 Global.cs, lines: 12-51
 
-Probably not the best idea letting my collection of every person be accessed and updated from everywhere trusting everything. On the other hand putting all my stringplaceholders in one easy to find location made updating them very easy and quick.
+Probably not the best idea letting my collection of every person be accessed and updated from everywhere trusting everything. The more I think about this though, I believe the way this would be done in a real environment would be to have this be a SQL database that the application would communicate with so how it is implemented is ok for its scope.
+
+However putting all my stringplaceholders in one easy to find location made updating them very easy and quick.
 
 <img src="https://github.com/RussellGoddard/WPF-Name_Address_Registration/blob/master/Pictures/Misc_Globals.PNG" width="1000">
 
