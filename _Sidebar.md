@@ -4,7 +4,7 @@
 <h2>WPF</h2>
 
 [Overview WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_Overview)<br />
-[DataGrid WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/DataGrid)<br />
+[DataGrid WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_DataGrid)<br />
 [Everything Else WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_EverythingElse)<br />
 <h2>C#</h2>
 
