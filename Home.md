@@ -1,3 +1,5 @@
+Link to executable [here](https://github.com/RussellGoddard/WPF-Name_Address_Registration/blob/master/NameAdd_Registration.exe?raw=true)
+
 This wiki will be used to show and describe how each portion of this WPF app works, use the sidebar for navigation. 
 
 All pictures shown are in the Pictures folder.
