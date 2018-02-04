@@ -9,7 +9,7 @@
 <h2>C#</h2>
 
 [Person Class](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Person)<br />
-[Name, PersonalAddress Class WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
+[Name, PersonalAddress Class](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
 [Create Person WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_CreatePerson)<br />
 [Save and load file WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_ReadAndWriteFile)<br />
 [Search WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Search)<br />
