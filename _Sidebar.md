@@ -3,16 +3,16 @@
 
 <h2>WPF</h2>
 
-[Overview WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_Overview)<br />
-[DataGrid WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_DataGrid)<br />
-[Everything Else WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_EverythingElse)<br />
+[Overview](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_Overview)<br />
+[DataGrid](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_DataGrid)<br />
+[Everything Else](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/WPF_EverythingElse)<br />
 <h2>C#</h2>
 
 [Person Class](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Person)<br />
 [Name, PersonalAddress Class](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Name-and-Personal-Address-Classes)<br />
-[Create Person WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_CreatePerson)<br />
-[Save and load file WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_ReadAndWriteFile)<br />
-[Search WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Search)<br />
-[Focus and Blur events WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_FocusBlur)<br />
-[Misc WIP](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Misc)<br />
+[Create Person](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_CreatePerson)<br />
+[Save and load file](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_ReadAndWriteFile)<br />
+[Search](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Search)<br />
+[Focus and Blur events](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_FocusBlur)<br />
+[Misc](https://github.com/RussellGoddard/WPF-Name_Address_Registration/wiki/C%23_Misc)<br />
 
